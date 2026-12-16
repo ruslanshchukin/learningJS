@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Фильмы</title>
+    <style>
+        button.active {
+            border: 3px solid black;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Фильмы</h1>
+
+    <button id="all-btn">Все</button>
+    <button id="scifi-btn">Фантастика</button>
+    <button id="drama-btn">Драма</button>
+    <button id="top-btn">Рейтинг выше 8</button>
+    <button id="new-btn">После 2010</button>
+
+    <ul id="list"></ul>
+    <p id="count"></p>
+
+    <script src="filter.js"></script>
+</body>
+</html>
